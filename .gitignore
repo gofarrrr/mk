@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+venv/
+env/
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Test outputs
+test-results/
+certification_reports/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# API Keys and Secrets (prevent exposure)
+*api_key*
+*API_KEY*
+*.key
+*.pem
+*_results_*.json
+*_trace_*.json

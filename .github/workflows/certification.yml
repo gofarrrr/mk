@@ -1,0 +1,101 @@
+name: V4 Platform Certification Suite
+
+on:
+  push:
+    branches: [ main, develop, certification-suite ]
+  pull_request:
+    branches: [ main ]
+  schedule:
+    # Run certification daily at 2 AM UTC
+    - cron: '0 2 * * *'
+
+jobs:
+  certification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    
+    services:
+      postgres:
+        image: postgres:13
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: gce_test
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+        ports:
+          - 5432:5432
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Set up Python 3.11
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.11'
+    
+    - name: Set up Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '18'
+    
+    - name: Install Python dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install pytest httpx pytest-asyncio pytest-mock locust pydantic fastapi uvicorn
+    
+    - name: Install Node dependencies  
+      run: |
+        npm init -y
+        npm install playwright
+        npx playwright install --with-deps
+    
+    - name: Set up environment for real services
+      run: |
+        echo "GEMINI_API_KEY=${{ secrets.GEMINI_API_KEY }}" > .env
+        echo "OPENAI_API_KEY=${{ secrets.OPENAI_API_KEY }}" >> .env
+        echo "ANTHROPIC_API_KEY=${{ secrets.ANTHROPIC_API_KEY }}" >> .env
+        echo "PERPLEXITY_API_KEY=${{ secrets.PERPLEXITY_API_KEY }}" >> .env
+        echo "SUPABASE_URL=${{ secrets.SUPABASE_URL }}" >> .env
+        echo "SUPABASE_SERVICE_ROLE_KEY=${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}" >> .env
+        echo "USE_REAL_SERVICES=true" >> .env
+        echo "CERTIFICATION_MODE=true" >> .env
+    
+    - name: Run Certification Suite
+      run: |
+        python tests/certification/run_certification_suite.py
+      env:
+        CI: true
+        GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+        SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+        SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        USE_REAL_SERVICES: true
+        CERTIFICATION_MODE: true
+    
+    - name: Upload certification reports
+      uses: actions/upload-artifact@v3
+      if: always()
+      with:
+        name: certification-reports
+        path: certification_reports/
+        retention-days: 30
+    
+    - name: Fail job if certification failed
+      run: |
+        if [ ! -f certification_reports/certification_report.json ]; then
+          echo "❌ Certification report not found"
+          exit 1
+        fi
+        
+        production_ready=$(cat certification_reports/certification_report.json | jq -r '.production_ready')
+        if [ "$production_ready" != "true" ]; then
+          echo "❌ Certification failed - platform not production ready"
+          exit 1
+        fi
+        
+        echo "✅ Certification passed - platform is production ready"

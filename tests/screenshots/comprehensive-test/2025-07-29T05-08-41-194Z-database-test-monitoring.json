@@ -1,0 +1,3429 @@
+{
+  "logs": [
+    {
+      "type": "debug",
+      "text": "[vite] connecting...",
+      "location": {
+        "url": "http://localhost:8080/@vite/client",
+        "lineNumber": 494,
+        "columnNumber": 8
+      },
+      "timestamp": "2025-07-29T05:08:33.764Z"
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connected.",
+      "location": {
+        "url": "http://localhost:8080/@vite/client",
+        "lineNumber": 613,
+        "columnNumber": 14
+      },
+      "timestamp": "2025-07-29T05:08:33.863Z"
+    },
+    {
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "location": {
+        "url": "http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=b3928e06",
+        "lineNumber": 17986,
+        "columnNumber": 53
+      },
+      "timestamp": "2025-07-29T05:08:34.157Z"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "location": {
+        "url": "http://localhost:8000/api/gce/knowledge-elements?limit=50&offset=0",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "timestamp": "2025-07-29T05:08:34.645Z"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "location": {
+        "url": "http://localhost:8000/api/gce/gop-executions/recent?limit=10&offset=0",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "timestamp": "2025-07-29T05:08:34.646Z"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "location": {
+        "url": "http://localhost:8000/api/gce/health",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "timestamp": "2025-07-29T05:08:34.649Z"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "location": {
+        "url": "http://localhost:8000/api/gce/knowledge-elements?limit=50&offset=0",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "timestamp": "2025-07-29T05:08:35.711Z"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "location": {
+        "url": "http://localhost:8000/api/gce/gop-executions/recent?limit=10&offset=0",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "timestamp": "2025-07-29T05:08:35.757Z"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "location": {
+        "url": "http://localhost:8000/api/gce/health",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "timestamp": "2025-07-29T05:08:35.758Z"
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connecting...",
+      "location": {
+        "url": "http://localhost:8080/@vite/client",
+        "lineNumber": 494,
+        "columnNumber": 8
+      },
+      "timestamp": "2025-07-29T05:08:36.232Z"
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connected.",
+      "location": {
+        "url": "http://localhost:8080/@vite/client",
+        "lineNumber": 613,
+        "columnNumber": 14
+      },
+      "timestamp": "2025-07-29T05:08:36.393Z"
+    },
+    {
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "location": {
+        "url": "http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=b3928e06",
+        "lineNumber": 17986,
+        "columnNumber": 53
+      },
+      "timestamp": "2025-07-29T05:08:36.867Z"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "location": {
+        "url": "http://localhost:8000/api/gce/knowledge-elements?limit=50&offset=0",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "timestamp": "2025-07-29T05:08:36.916Z"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "location": {
+        "url": "http://localhost:8000/api/gce/health",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "timestamp": "2025-07-29T05:08:36.933Z"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "location": {
+        "url": "http://localhost:8000/api/gce/health",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "timestamp": "2025-07-29T05:08:37.844Z"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "location": {
+        "url": "http://localhost:8000/api/gce/knowledge-elements?limit=50&offset=0",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "timestamp": "2025-07-29T05:08:37.844Z"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "location": {
+        "url": "http://localhost:8000/api/gce/health",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "timestamp": "2025-07-29T05:08:39.829Z"
+    }
+  ],
+  "networkRequests": [
+    {
+      "url": "http://localhost:8080/",
+      "method": "GET",
+      "headers": {
+        "accept-language": "en-US",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\""
+      },
+      "timestamp": "2025-07-29T05:08:33.586Z"
+    },
+    {
+      "url": "http://localhost:8080/@vite/client",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.609Z"
+    },
+    {
+      "url": "https://cdn.gpteng.co/gptengineer.js",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.610Z"
+    },
+    {
+      "url": "http://localhost:8080/src/main.tsx?t=1753765323020",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.610Z"
+    },
+    {
+      "url": "http://localhost:8080/@react-refresh",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.615Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/vite/dist/client/env.mjs",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/@vite/client",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.634Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/main.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.635Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/main.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.723Z"
+    },
+    {
+      "url": "http://localhost:8080/src/App.tsx?t=1753765323020",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/main.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.732Z"
+    },
+    {
+      "url": "http://localhost:8080/src/index.css?t=1753765323020",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/main.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.733Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-TJE776R7.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.770Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-WOOG5QLI.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.770Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/toaster.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.774Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/sonner.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.774Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/tooltip.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.774Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.774Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.775Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/next-themes.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.776Z"
+    },
+    {
+      "url": "http://localhost:8080/src/pages/NotFound.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.777Z"
+    },
+    {
+      "url": "http://localhost:8080/src/pages/GCEDashboard.tsx?t=1753765193617",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.777Z"
+    },
+    {
+      "url": "http://localhost:8080/src/pages/GOPAnalysis.tsx?t=1753765323020",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.777Z"
+    },
+    {
+      "url": "http://localhost:8080/src/pages/FIRMonitorExample.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.777Z"
+    },
+    {
+      "url": "http://localhost:8080/src/pages/KnowledgeBase.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.777Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/layout/ModernLayout.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.777Z"
+    },
+    {
+      "url": "http://localhost:8080/src/hooks/use-toast.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/toaster.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.814Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/toast.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/toaster.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.814Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/sonner.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/sonner.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.815Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/react.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/tooltip.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.816Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/tooltip.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.821Z"
+    },
+    {
+      "url": "http://localhost:8080/src/lib/utils.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/tooltip.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.823Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-VJA3Q2RH.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.835Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-LYJUZW3I.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.837Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/pages/GCEDashboard.tsx?t=1753765193617",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.839Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/card.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/pages/GOPAnalysis.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.850Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/button.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/pages/GOPAnalysis.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.851Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/textarea.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/pages/GOPAnalysis.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.851Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/badge.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/pages/GOPAnalysis.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.852Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/lucide-react.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/pages/GOPAnalysis.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.852Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/resizable.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/pages/KnowledgeBase.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.869Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/ModernKnowledgeElementListPanel.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/pages/KnowledgeBase.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.869Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/KnowledgeElementDetailPanel.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/pages/KnowledgeBase.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.869Z"
+    },
+    {
+      "url": "http://localhost:8080/src/hooks/useGCE.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/pages/KnowledgeBase.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.873Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-toast.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/toast.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.999Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/class-variance-authority.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/toast.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:33.999Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/clsx.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/lib/utils.ts",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.005Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/tailwind-merge.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/lib/utils.ts",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.006Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-YEBTRPJE.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.006Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-BNDXALWN.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.007Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-HIL34IYH.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.007Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-W5EPWQ5Q.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.007Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-6HAQP4RN.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.008Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-Y4R6SNBW.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.010Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-6EZ4ISZI.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.010Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-FNM45NKK.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.011Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-5VNSRDWJ.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.011Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-CHAATTAQ.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.011Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-BOZTAUK3.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.011Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-XDSM6AEZ.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.012Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-slot.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/button.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.018Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/alert.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.023Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/tabs.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.023Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/GOPExecutionMonitor.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.025Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ChatInterface.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.026Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/gce/GOPExecutionDetailModal.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.026Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/prompt-editor/PromptEditorView.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.026Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/glassbox/GOPLiveTimeline.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.026Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/react-resizable-panels.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/resizable.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.029Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/input.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernKnowledgeElementListPanel.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.031Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/scroll-area.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernKnowledgeElementListPanel.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.031Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/slider.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernKnowledgeElementListPanel.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.031Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/separator.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/KnowledgeElementDetailPanel.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.033Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/date-fns.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/KnowledgeElementDetailPanel.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.033Z"
+    },
+    {
+      "url": "http://localhost:8080/src/services/gce/gceService.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/hooks/useGCE.ts",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.043Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-U7P2NEEE.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/class-variance-authority.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.044Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-VIBCNZ4C.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-toast.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.070Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tabs.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/tabs.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.091Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/table.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/GOPExecutionMonitor.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.095Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/select.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/GOPExecutionMonitor.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.095Z"
+    },
+    {
+      "url": "http://localhost:8080/src/hooks/useChatWebSocket.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ChatInterface.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.097Z"
+    },
+    {
+      "url": "http://localhost:8080/src/services/chat/chatService.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ChatInterface.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.098Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/dialog.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/gce/GOPExecutionDetailModal.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.100Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/accordion.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/gce/GOPExecutionDetailModal.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.100Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/glassbox/ReasoningExplorer.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/gce/GOPExecutionDetailModal.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.100Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/prompt-editor/TemplateList.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/prompt-editor/PromptEditorView.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.101Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/prompt-editor/TemplateEditor.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/prompt-editor/PromptEditorView.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.101Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/prompt-editor/EffectivenessMetrics.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/prompt-editor/PromptEditorView.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.101Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/prompt-editor/ABTestManager.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/prompt-editor/PromptEditorView.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.101Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-scroll-area.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/scroll-area.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.104Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-slider.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/slider.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.107Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/framer-motion.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/glassbox/GOPLiveTimeline.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.107Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/progress.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/glassbox/GOPLiveTimeline.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.108Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-separator.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/separator.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.114Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-TDARW3DY.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tabs.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.120Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-select.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/select.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.126Z"
+    },
+    {
+      "url": "http://localhost:8080/src/types/chat.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/services/chat/chatService.ts",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.128Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-dialog.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/dialog.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.128Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-accordion.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/accordion.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.132Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/prompt-editor/VariableInjectionTester.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/prompt-editor/TemplateEditor.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.134Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/label.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/prompt-editor/ABTestManager.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.135Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-7UODXDMX.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-slider.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.136Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-6ZMM2PAV.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-slider.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.136Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-progress.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/progress.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.140Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-AAF52NJP.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-select.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.140Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-label.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/label.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.145Z"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.206Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/knowledge-elements?limit=50&offset=0",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "content-type": "application/json",
+        "sec-ch-ua-mobile": "?0",
+        "accept-language": "en-US"
+      },
+      "timestamp": "2025-07-29T05:08:34.498Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/gop-executions/recent?limit=10&offset=0",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "content-type": "application/json",
+        "sec-ch-ua-mobile": "?0",
+        "accept-language": "en-US"
+      },
+      "timestamp": "2025-07-29T05:08:34.499Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/health",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "content-type": "application/json",
+        "sec-ch-ua-mobile": "?0",
+        "accept-language": "en-US"
+      },
+      "timestamp": "2025-07-29T05:08:34.499Z"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://fonts.googleapis.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:34.635Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/knowledge-elements?limit=50&offset=0",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "content-type": "application/json",
+        "sec-ch-ua-mobile": "?0",
+        "accept-language": "en-US"
+      },
+      "timestamp": "2025-07-29T05:08:35.695Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/gop-executions/recent?limit=10&offset=0",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "content-type": "application/json",
+        "sec-ch-ua-mobile": "?0",
+        "accept-language": "en-US"
+      },
+      "timestamp": "2025-07-29T05:08:35.700Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/health",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "content-type": "application/json",
+        "sec-ch-ua-mobile": "?0",
+        "accept-language": "en-US"
+      },
+      "timestamp": "2025-07-29T05:08:35.700Z"
+    },
+    {
+      "url": "http://localhost:8000/",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:35.941Z"
+    },
+    {
+      "url": "http://localhost:8080/knowledge-base",
+      "method": "GET",
+      "headers": {
+        "accept-language": "en-US",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\""
+      },
+      "timestamp": "2025-07-29T05:08:36.115Z"
+    },
+    {
+      "url": "http://localhost:8080/@vite/client",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"5c73-LFiVgnNJ81hVDEhe+qNcMhAJz5o\"",
+        "referer": "http://localhost:8080/knowledge-base",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.158Z"
+    },
+    {
+      "url": "https://cdn.gpteng.co/gptengineer.js",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.158Z"
+    },
+    {
+      "url": "http://localhost:8080/src/main.tsx?t=1753765323020",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"2a4-Tcoz+9Q6pd1TUxgP3nqlBxSwGR8\"",
+        "referer": "http://localhost:8080/knowledge-base",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.159Z"
+    },
+    {
+      "url": "http://localhost:8080/@react-refresh",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"5459-W4xlIRvs7CzM1FW1IVU0Uw0TIxA\"",
+        "referer": "http://localhost:8080/knowledge-base",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.159Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/vite/dist/client/env.mjs",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"355-CGjfmZq189enq52t0rVS1QE6cQ8\"",
+        "referer": "http://localhost:8080/@vite/client",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.164Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/main.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.218Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/main.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.220Z"
+    },
+    {
+      "url": "http://localhost:8080/src/App.tsx?t=1753765323020",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"1bc6-4bxrRkITFUAKARQR1tOQJ0jpD6g\"",
+        "referer": "http://localhost:8080/src/main.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.225Z"
+    },
+    {
+      "url": "http://localhost:8080/src/index.css?t=1753765323020",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"1b42c-qVvGeCRb0YefjNmfeMWf0F59Dgg\"",
+        "referer": "http://localhost:8080/src/main.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.225Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-TJE776R7.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.225Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-WOOG5QLI.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.225Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-VJA3Q2RH.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.228Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/toaster.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"1020-hB8fIcStm0wDMW92VNFJqGgqxmo\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.260Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/sonner.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"bb0-nSJ0CT/AVJbdAeLBkvOHHEhBHD4\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.261Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/tooltip.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"d59-xzA71lvxxJF2D+45IbxAq/2JmYE\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.262Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.264Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/react-router-dom.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.267Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/next-themes.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.267Z"
+    },
+    {
+      "url": "http://localhost:8080/src/pages/NotFound.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"eca-EjsTc0KU7vXJFXWT9kkaXJYyLEA\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.268Z"
+    },
+    {
+      "url": "http://localhost:8080/src/pages/GCEDashboard.tsx?t=1753765193617",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"8ad-uYEg3m/kFQ6gHUdS6E+QKQa9Vgw\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.270Z"
+    },
+    {
+      "url": "http://localhost:8080/src/pages/GOPAnalysis.tsx?t=1753765323020",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"7dec-dg1qNxnUX/2zDk7Oo0us+sAypOw\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.271Z"
+    },
+    {
+      "url": "http://localhost:8080/src/pages/FIRMonitorExample.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"ba2f-BOFkqGWovTC2N83GFFnJvrIupYU\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.271Z"
+    },
+    {
+      "url": "http://localhost:8080/src/pages/KnowledgeBase.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"5a6f-yalvLoX/zgx5gaSFHnhS2QTIULc\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.272Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/layout/ModernLayout.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"3790-qR++NYMHBhib+MtLUoo3XoooL3c\"",
+        "referer": "http://localhost:8080/src/App.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.272Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-LYJUZW3I.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@tanstack_react-query.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.273Z"
+    },
+    {
+      "url": "http://localhost:8080/src/hooks/use-toast.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"c16-gd4IqEDpQhiM/8X2Wve+lifeDwk\"",
+        "referer": "http://localhost:8080/src/components/ui/toaster.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.290Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/toast.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"2071-HU9FJ9PWVLaZhEnJ2fB1FC+4tWI\"",
+        "referer": "http://localhost:8080/src/components/ui/toaster.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.290Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/sonner.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/sonner.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.294Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/react.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/tooltip.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.306Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/tooltip.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.306Z"
+    },
+    {
+      "url": "http://localhost:8080/src/lib/utils.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"d7-IqxJ4v5nhHktbpg/bEzHemVN0wA\"",
+        "referer": "http://localhost:8080/src/components/ui/tooltip.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.309Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-YEBTRPJE.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.310Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-BNDXALWN.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.318Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-HIL34IYH.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.319Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-W5EPWQ5Q.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.319Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-6HAQP4RN.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.323Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-Y4R6SNBW.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.323Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-6EZ4ISZI.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.327Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-FNM45NKK.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.327Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-5VNSRDWJ.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.328Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-CHAATTAQ.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.337Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-BOZTAUK3.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.337Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-XDSM6AEZ.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.340Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"b8ae-3pCG3cVVGOo0lrmVJ0cOAeESiHk\"",
+        "referer": "http://localhost:8080/src/pages/GCEDashboard.tsx?t=1753765193617",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.342Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/card.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"15a5-RMxlUfx1092cMYlzGXVLXVHNiGs\"",
+        "referer": "http://localhost:8080/src/pages/GOPAnalysis.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.342Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/button.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"10a1-ibOtOubgoGWrOZZLb09eY168El8\"",
+        "referer": "http://localhost:8080/src/pages/GOPAnalysis.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.342Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/textarea.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"baf-0ag3MCWZ8tzBuQ57TMFwRXtiZas\"",
+        "referer": "http://localhost:8080/src/pages/GOPAnalysis.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.343Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/badge.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"b86-OhEuKqAukVB4lRTfZ1mp/TVaJX8\"",
+        "referer": "http://localhost:8080/src/pages/GOPAnalysis.tsx?t=1753765323020",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.345Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/lucide-react.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/pages/GOPAnalysis.tsx?t=1753765323020",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.346Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/resizable.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"10e9-9D0CoKM12vo5058PJee+FhOMW04\"",
+        "referer": "http://localhost:8080/src/pages/KnowledgeBase.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.347Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/ModernKnowledgeElementListPanel.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"7ac5-ak55/LVNf8AoebSo/r49Q7+4RbE\"",
+        "referer": "http://localhost:8080/src/pages/KnowledgeBase.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.347Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/KnowledgeElementDetailPanel.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"c7eb-EOl7w/IT1FTzSxFy+D3/usojOgI\"",
+        "referer": "http://localhost:8080/src/pages/KnowledgeBase.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.350Z"
+    },
+    {
+      "url": "http://localhost:8080/src/hooks/useGCE.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"d7d-+WHEYtLPouR6MLl4CTIRm1un/SQ\"",
+        "referer": "http://localhost:8080/src/pages/KnowledgeBase.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.351Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-toast.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/toast.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.360Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/class-variance-authority.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/toast.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.360Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-VIBCNZ4C.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-toast.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.366Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-U7P2NEEE.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/class-variance-authority.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.366Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/clsx.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/lib/utils.ts",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.368Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/tailwind-merge.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/lib/utils.ts",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.368Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/alert.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"112d-AgcMY8KV/Q05+eejhFtNpFa/vWQ\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.376Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/tabs.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"1210-I88GewsBXGt6yw/cLCM6YXMMvEw\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.376Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/GOPExecutionMonitor.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"b66d-RNaagnAIi7Fdtzg+fiQ8bVtjr1k\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.378Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ChatInterface.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"6add-VzEzPSHwIO/ZEno6HC9IAg6Pcpo\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.385Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/gce/GOPExecutionDetailModal.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"e2f3-YAgaKW29c2b5E6+l13YgEXXqHSQ\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.392Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/prompt-editor/PromptEditorView.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"3b27-kDgreVDwsauOdDm7911C0ms4o9I\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.393Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/glassbox/GOPLiveTimeline.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"6af1-DWBtZly6+p8z71E1DLdVIaflbtE\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernGCEDashboardLayout.tsx?t=1753765193617",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.393Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-slot.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/button.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.397Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/react-resizable-panels.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/resizable.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.401Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/input.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"bf6-8k8b7oAmbwZH8C3YMG+elLbk5AY\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernKnowledgeElementListPanel.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.403Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/scroll-area.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"134b-JM5qVe6ivqKj02ElS6MuRHK9ui0\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernKnowledgeElementListPanel.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.403Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/slider.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"f95-C8BpBCZq56cI8R4lAY2fMvBqQAg\"",
+        "referer": "http://localhost:8080/src/components/dashboard/ModernKnowledgeElementListPanel.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.403Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/separator.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"ba0-t3xGIXidq88Ox7p7Zl0XSrPyBb0\"",
+        "referer": "http://localhost:8080/src/components/dashboard/KnowledgeElementDetailPanel.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.491Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/date-fns.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/dashboard/KnowledgeElementDetailPanel.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.494Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tabs.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/tabs.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.506Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/table.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"1bd1-mooIpTRxS3+t+mnnCArzxUZ+ls8\"",
+        "referer": "http://localhost:8080/src/components/dashboard/GOPExecutionMonitor.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.511Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/select.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"2e85-yvOWEUxGx7kpcJ1WtHUQchXGZHQ\"",
+        "referer": "http://localhost:8080/src/components/dashboard/GOPExecutionMonitor.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.512Z"
+    },
+    {
+      "url": "http://localhost:8080/src/hooks/useChatWebSocket.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"2159-Pi9eM2XCUASeYMU1AiN0M8k//KY\"",
+        "referer": "http://localhost:8080/src/components/ChatInterface.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.517Z"
+    },
+    {
+      "url": "http://localhost:8080/src/services/chat/chatService.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"162f-J8wminyPuysKJ7eTsxu4E8WUkGU\"",
+        "referer": "http://localhost:8080/src/components/ChatInterface.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.518Z"
+    },
+    {
+      "url": "http://localhost:8080/src/services/gce/gceService.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"b89f-b2N7FQGqFYSOHSVEUSulmBTqlok\"",
+        "referer": "http://localhost:8080/src/hooks/useGCE.ts",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.521Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/framer-motion.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/glassbox/GOPLiveTimeline.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.521Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/progress.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"cff-05S/neYIkt8tCGBBCYWMJ8K9sWs\"",
+        "referer": "http://localhost:8080/src/components/glassbox/GOPLiveTimeline.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.522Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-scroll-area.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/scroll-area.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.522Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/dialog.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"2120-zfahTzo/eRiZbCUTdI6PJNLSE0w\"",
+        "referer": "http://localhost:8080/src/components/gce/GOPExecutionDetailModal.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.528Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/accordion.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"14ff-CwW+a/256/oXMn8azIc/w6J69g4\"",
+        "referer": "http://localhost:8080/src/components/gce/GOPExecutionDetailModal.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.535Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/glassbox/ReasoningExplorer.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"adbb-ZeKoKbi1kNcQ29Di7wPBIBn16qs\"",
+        "referer": "http://localhost:8080/src/components/gce/GOPExecutionDetailModal.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.543Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/prompt-editor/TemplateList.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"3d36-WU40wqwW3RDfW3x4GawUY9ZakcQ\"",
+        "referer": "http://localhost:8080/src/components/dashboard/prompt-editor/PromptEditorView.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.545Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/prompt-editor/TemplateEditor.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"461a-CYQGhPFrdaEQ7hk3BQlrLRn7RN8\"",
+        "referer": "http://localhost:8080/src/components/dashboard/prompt-editor/PromptEditorView.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.545Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/prompt-editor/EffectivenessMetrics.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"9770-RjEEMsluHMB4hwzMtRn6WBGhJ8U\"",
+        "referer": "http://localhost:8080/src/components/dashboard/prompt-editor/PromptEditorView.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.549Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/prompt-editor/ABTestManager.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"90c7-q+eXo7MtTY/edZESXprmL/fLXN4\"",
+        "referer": "http://localhost:8080/src/components/dashboard/prompt-editor/PromptEditorView.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.551Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-slider.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/slider.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.551Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-TDARW3DY.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-tabs.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.557Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-6ZMM2PAV.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-scroll-area.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.558Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-7UODXDMX.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-slider.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.568Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-separator.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/separator.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.568Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-select.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/select.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.623Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/chunk-AAF52NJP.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-select.js?v=b3928e06",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.631Z"
+    },
+    {
+      "url": "http://localhost:8080/src/types/chat.ts",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"11e-ql3/2vJLOPGx3xx5fOiOnXyrWbw\"",
+        "referer": "http://localhost:8080/src/services/chat/chatService.ts",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.700Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-progress.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/progress.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.710Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-dialog.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/dialog.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.720Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-accordion.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/accordion.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.726Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/dashboard/prompt-editor/VariableInjectionTester.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"4375-VQJ7Ks+U+uuGpNuABB8TJVm7BpU\"",
+        "referer": "http://localhost:8080/src/components/dashboard/prompt-editor/TemplateEditor.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.834Z"
+    },
+    {
+      "url": "http://localhost:8080/src/components/ui/label.tsx",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "if-none-match": "W/\"b7b-oLWKC5UyhzJ+yi4fSuRdvdwGxdw\"",
+        "referer": "http://localhost:8080/src/components/dashboard/prompt-editor/ABTestManager.tsx",
+        "accept-language": "en-US",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36"
+      },
+      "timestamp": "2025-07-29T05:08:36.834Z"
+    },
+    {
+      "url": "http://localhost:8080/node_modules/.vite/deps/@radix-ui_react-label.js?v=b3928e06",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/src/components/ui/label.tsx",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.860Z"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.867Z"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+      "method": "GET",
+      "headers": {
+        "origin": "http://localhost:8080",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://fonts.googleapis.com/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "accept-language": "en-US",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "timestamp": "2025-07-29T05:08:36.879Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/knowledge-elements?limit=50&offset=0",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "content-type": "application/json",
+        "sec-ch-ua-mobile": "?0",
+        "accept-language": "en-US"
+      },
+      "timestamp": "2025-07-29T05:08:36.883Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/health",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "content-type": "application/json",
+        "sec-ch-ua-mobile": "?0",
+        "accept-language": "en-US"
+      },
+      "timestamp": "2025-07-29T05:08:36.884Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/knowledge-elements?limit=50&offset=0",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "content-type": "application/json",
+        "sec-ch-ua-mobile": "?0",
+        "accept-language": "en-US"
+      },
+      "timestamp": "2025-07-29T05:08:37.820Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/health",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "content-type": "application/json",
+        "sec-ch-ua-mobile": "?0",
+        "accept-language": "en-US"
+      },
+      "timestamp": "2025-07-29T05:08:37.821Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/health",
+      "method": "GET",
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "http://localhost:8080/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+        "content-type": "application/json",
+        "sec-ch-ua-mobile": "?0",
+        "accept-language": "en-US"
+      },
+      "timestamp": "2025-07-29T05:08:39.827Z"
+    }
+  ],
+  "errors": [
+    {
+      "url": "http://localhost:8000/api/gce/knowledge-elements?limit=50&offset=0",
+      "status": 503,
+      "statusText": "Service Unavailable",
+      "timestamp": "2025-07-29T05:08:34.645Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/gop-executions/recent?limit=10&offset=0",
+      "status": 503,
+      "statusText": "Service Unavailable",
+      "timestamp": "2025-07-29T05:08:34.646Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/health",
+      "status": 503,
+      "statusText": "Service Unavailable",
+      "timestamp": "2025-07-29T05:08:34.647Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/knowledge-elements?limit=50&offset=0",
+      "status": 503,
+      "statusText": "Service Unavailable",
+      "timestamp": "2025-07-29T05:08:35.711Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/gop-executions/recent?limit=10&offset=0",
+      "status": 503,
+      "statusText": "Service Unavailable",
+      "timestamp": "2025-07-29T05:08:35.757Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/health",
+      "status": 503,
+      "statusText": "Service Unavailable",
+      "timestamp": "2025-07-29T05:08:35.758Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/knowledge-elements?limit=50&offset=0",
+      "status": 503,
+      "statusText": "Service Unavailable",
+      "timestamp": "2025-07-29T05:08:36.915Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/health",
+      "status": 503,
+      "statusText": "Service Unavailable",
+      "timestamp": "2025-07-29T05:08:36.933Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/health",
+      "status": 503,
+      "statusText": "Service Unavailable",
+      "timestamp": "2025-07-29T05:08:37.844Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/knowledge-elements?limit=50&offset=0",
+      "status": 503,
+      "statusText": "Service Unavailable",
+      "timestamp": "2025-07-29T05:08:37.844Z"
+    },
+    {
+      "url": "http://localhost:8000/api/gce/health",
+      "status": 503,
+      "statusText": "Service Unavailable",
+      "timestamp": "2025-07-29T05:08:39.829Z"
+    }
+  ]
+}
